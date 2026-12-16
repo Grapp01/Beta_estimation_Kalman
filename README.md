@@ -1,6 +1,6 @@
 # Dynamic Beta Estimation: OLS, Rolling OLS, RWLS and Kalman Filter
 
-A Python framework for estimating the *time-varying market beta* of an equity against a benchmark (SPY) and for comparing four estimators on real data, on synthetic data with a known ground truth, and on semi-synthetic data built from real market noise.
+A Python framework for estimating the *time-varying market beta* of an equity against a benchmark (SPY) and comparing four estimators on real data, on synthetic data with a known ground truth, and on semi-synthetic data built from real market noise.
 
 | Estimator | Idea | Adapts to beta time-varying? |
 |---|---|---|
