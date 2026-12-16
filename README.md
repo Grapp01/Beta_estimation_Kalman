@@ -54,7 +54,7 @@ The parameters are modelled as a random walk:
 
 $$
 \begin{aligned}
-x(t+1) &= A\,x(t) + G\w(t), \qquad w \sim \mathcal N(0, Q) \\
+x(t+1) &= A\,x(t) + G\,w(t), \qquad w \sim \mathcal N(0, Q) \\
 y(t) &= C(t)\,x(t) + v(t), \qquad v \sim \mathcal N(0, R)
 \end{aligned}
 $$
