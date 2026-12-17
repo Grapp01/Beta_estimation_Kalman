@@ -77,7 +77,7 @@ The reported beta is the filtered estimate `β̂(t|t)`, and the reported uncerta
 
 $$
 \hat R(t+1) = \lambda_R\,\hat R(t) + (1-\lambda_R)\,\big[\varepsilon(t)^2 + C(t)\,P(t|t)\,C(t)^\top\big], \qquad
-Q(t) = \mathrm{diag}\!\Big(q_\alpha,\; \tilde q_\beta\,\frac{\hat R(t)}{\sigma_m^2}\Big),
+Q(t) = \mathrm{diag}\Big(q_\alpha\, \tilde q_\beta\frac{\hat R(t)}{\sigma_m^2}\Big),
 $$
 
 where `ε(t) = y(t) − C(t) x̂(t|t)` is the a-posteriori residual and `σ²ₘ` the sample variance of the benchmark returns. Since `E[ε²] = R − C P(t|t) Cᵀ`, the bracket is an unbiased sample of `R` itself. Using the a-priori innovation `e(t)²` instead would estimate `S = R + C P(t|t-1) Cᵀ`, i.e. `R` plus the state uncertainty (available with `est_kalman(..., r_mode="innovation")`). The intercept is given a very small process noise (`q_α = 3·10⁻⁶ · Var(y)`), so `α` is almost constant.
