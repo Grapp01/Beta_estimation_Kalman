@@ -50,11 +50,11 @@ The effective memory is about `1/(1-λ)` observations (`λ = 0.9667` gives rough
 
 ### 3. Kalman filter
 
-The parameters are modelled as a random walk:
+The parameters are modeled as a random walk:
 
 $$
 \begin{aligned}
-x(t+1) &= A\,x(t) + G\,w(t), \qquad w \sim \mathcal N(0, Q) \\
+x(t+1) &= A\,x(t) + Gw(t), \qquad w \sim \mathcal N(0, Q) \\
 y(t) &= C(t)\,x(t) + v(t), \qquad v \sim \mathcal N(0, R)
 \end{aligned}
 $$
